@@ -1,0 +1,88 @@
+﻿@{
+    ViewData["Title"] = "Keep in touch with us";
+}
+
+<!-- the top orange header-->
+<div class="top-bar">
+    <a href="@Url.Action("Login", "Home")"> Log Out </a> Profile  <span class="icon"> &#128100;</span>
+</div>
+
+<!-- main header: including the logo, nav and search bar -->
+<div class="header">
+    <div class="header-logo">
+        <a href="~/"><img src="~/images/pinkcarelogo.png" alt="Pink Care Logo" /></a>
+        <span class="brand-text"> Pink </span>
+        <span class="brand-sub"> est. 2016 </span>
+    </div>
+    <nav class="header-nav">
+        <a href="@Url.Action("About Pink Care", "Home")"> About Us </a>
+        <a href="@Url.Action("Blogs", "Home")"> Blogs and Latest News </a>
+        <a href="@Url.Action("Keep in touch with us", "Home")" class="active"> Contact Us </a>
+    </nav>
+    <form class="header-search">
+        <input type="text" placeholder="Search" />
+        <button type="submit"> &#128270; </button>
+    </form>
+</div>
+
+<div class="split-container">
+    <div class="left-panel">
+        <img src="~/images/Pink-logo.png" alt="Pink Logo" height="180" />
+    </div>
+    <div class="right-panel">
+        <h2 class="contact-title"> Get in Touch with Pink Care </h2>
+      <p class="contact-text">
+          We'd love to hear from you! Whether you have questions about our products, want to learn more about our mission, or are interested in partnering with us, feel free to reach out.
+          You can contact us via email at: kefilom@pinkcare.co.za  
+         Or contact us via telephone: 081 210 9495
+      </p>
+        <h2 class="contact-title"> Physical Address </h2>
+        <p class="contact-text">
+            8 Tandia Gardens
+            Buccleuch, Sandton
+            Johannesburg
+            2031
+        </p>
+        <h2 class="contact-title"> Postal Address </h2>
+        <p class="contact-text">
+            P.O Box 2050
+            Howick
+            2032
+        </p>
+    </div>
+</div>
+
+<!-- footer -->
+<div class="footer">
+    <div class="footer-section">
+        <strong> Follow Us on: </strong>
+        <div class="social-list">
+            <a href="https://www.instagram.com/_pinkcare/" target="blank" rel="noopener noreferrer">
+                <span class="social-icon"> &#x1F4F1 </span>
+                _pinkcare
+            </a>
+            <a href="https://www.facebook.com/pinkkzn" target="blank" rel="noopener noreferrer">
+                <span class="social-icon"> &#x1F4F7 </span>
+                Pink Care
+            </a>
+            <a href="https://x.com/_pinkcare" target="blank" rel="noopener noreferrer">
+                <span class="social-icon"> &#x1F426 </span>
+                _pinkcare
+            </a>
+        </div>
+    </div>
+    <div class="footer-section">
+        <strong> Our Products </strong>
+        <ul>
+            <li> <a href="@Url.Action("Donations", "Home")"> Washable pads and menstrual cups  </a> </li>
+        </ul>
+    </div>
+    <div class="footer-section">
+        <strong> More Information </strong>
+        <ul>
+            <li> <a href="@Url.Action("About Pink Care", "Home")"> About Us </a> </li>
+            <li> <a href="@Url.Action("Blogs", "Home")"> Blogs and Latest News </a> </li>
+
+        </ul>
+    </div>
+</div>

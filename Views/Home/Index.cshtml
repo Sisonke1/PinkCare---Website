@@ -1,0 +1,140 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+    }
+    .background-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('/images/Pink-logo.png'); 
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat; 
+        background-attachment: fixed;
+        z-index: -1;
+    }
+    .background-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .content-wrapper {
+        position: relative;
+        display: flex;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        padding: 0 50px;
+    }
+    .main-title {
+        font-size: 4rem;
+        font-weight: bold;
+        color: black;
+        margin-bottom: 30px;
+        text-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        line-height: 1.2;
+    }
+    .subtitle {
+        font-size: 1.8rem;
+        font-weight: normal;
+        color: black;
+        margin-top: 20px;
+        text-shadow: 0 4px 15px rgba(166, 22, 0.1);
+        opacity: 0.9;
+    }
+    .cta-button {
+        font-size: 1.2rem;
+        font-weight: normal;
+        margin-top: 20px;
+        padding: 15px 30px;
+        font-size: 1.2rem;
+        color: white;
+        background-color: #ff4081; /* Pink color */
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+        display: inline-block;
+        text-decoration: none;
+    }
+    .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 64, 129, 0.6);
+            color: #fff;
+            text-decoration: none; /* Darker pink on hover */
+        }
+
+    @@media (max-width: 768px) {
+        .main-title {
+            font-size: 2.5rem !important;
+            padding: 0 20px;
+        }
+
+        .subtitle {
+            font-size: 1.4rem !important;
+        }
+
+        .cta-button {
+            font-size: 1.1rem !important;
+            padding: 12px 25px !important;
+        }
+
+        .content-wrapper {
+            padding: 0 30px;
+        }
+    }
+
+    @@media (max-width: 480px) {
+        .main-title {
+            font-size: 2rem !important;
+        }
+
+        .subtitle {
+            font-size: 1.2rem !important;
+        }
+
+        .cta-button {
+            font-size: 1rem !important;
+            padding: 10px 20px !important;
+        }
+
+        .background-container {
+            background-attachment: scroll;
+        }
+    }
+</style> 
+<!-- background image container -->
+<div class="background-container">
+    <div class="background-overlay"></div>
+</div>
+
+<!-- page content -->
+<div class="content-wrapper">
+    <h1 class="main-title">
+        Pink <br> Welcome To Pink Care
+        <div class="subtitle">
+           We ar commited to ensuring eco-friendly menstrual hygiene products are options that women 
+           in SA can choose from: sanitary pads, menstrual cup and washable pad
+        </div>
+    </h1>
+    <a href="@Url.Action("register", "Home")" class="cta-button">
+        Continue
+    </a>
+</div>
